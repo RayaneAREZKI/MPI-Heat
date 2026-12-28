@@ -1,0 +1,7 @@
+metric,value
+grid_size,512
+steps,1000
+processes,8
+minimum_temperature,0.00000000
+maximum_temperature,0.03977382
+execution_time,0.52692342

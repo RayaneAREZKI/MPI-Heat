@@ -1,0 +1,4 @@
+.vscode/
+heat_serial
+heat_mpi
+*.exe
